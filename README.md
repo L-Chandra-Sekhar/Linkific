@@ -1,4 +1,4 @@
-# Linkific -- URL Management Tool
+# Linkific -- Portfolio Website
 
 **Status:** In Development
 
